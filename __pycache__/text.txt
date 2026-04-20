@@ -1,0 +1,51 @@
+● Bash(python run.py --test)
+  ⎿  ============================================================
+     CmdWeaver-Lite Quick Test
+     ============================================================
+     … +16 lines (ctrl+o to expand)  
+  ⎿  API Error: Content block not found
+
+● All tests pass without warnings. The CmdWeaver-Lite simulation system is complete.                                                                               
+
+  Summary                                                                                                                                                          
+                                                                                                                                                                     I've built the complete CmdWeaver-Lite: Adaptive Threshold Evolution system with all 6 deliverables:                                                             
+                                                                                                                                                                   
+  Core Files                                                                                                                                                       
+                                                                                                                                                                   
+  ┌────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │        File        │                                             Description                                              │
+  ├────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ log_generator.py   │ Synthetic SIEM log generator with Poisson distributions, drift injection, and 12 behavioral features │
+  ├────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ page_hinkley.py    │ Page-Hinkley drift detection per feature with CUSUM statistics                                       │
+  ├────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ simulation.py      │ GP + Page-Hinkley adaptive rule evolution (N=20, tournament selection, 2-point crossover)            │
+  ├────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ baseline_manual.py │ Manual tuning baseline with 72h MTTR and linear degradation model                                    │
+  ├────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ evaluate.py        │ 30-trial comparison with Wilcoxon signed-rank test, metrics, and visualization                       │
+  ├────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ dashboard.py       │ Streamlit live monitoring dashboard                                                                  │
+  └────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+  Supporting Files
+
+  - requirements.txt - Python dependencies
+  - run.py - Quick runner script (--test, --mode quick/full, --dashboard)
+  - report.md - Results documentation template
+  - __init__.py - Package exports
+
+  Usage
+
+  # Quick test
+  python run.py --test
+
+  # Quick evaluation (5 trials, 10k events)
+  python run.py --mode quick
+
+  # Full evaluation (30 trials, 100k events)
+  python run.py --mode full
+
+  # Launch dashboard
+  python run.py --dashboard
+  
